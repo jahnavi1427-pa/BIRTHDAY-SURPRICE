@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday!</title>
+    <style>
+        body{
+            font-family:Arial,sans-serif;
+            background:linear-gradient(135deg,#ff758c,#ff7eb3);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+        .box{
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            text-align:center;
+            width:320px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.2);
+        }
+        input{
+            padding:10px;
+            width:90%;
+            margin:10px 0;
+        }
+        button{
+            padding:10px 20px;
+            background:#ff4081;
+            color:white;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+        #message{
+            display:none;
+            margin-top:20px;
+            animation:fade 2s;
+        }
+        @keyframes fade{
+            from{opacity:0;}
+            to{opacity:1;}
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>🎁 Secret Birthday Gift</h2>
+    <p>Enter the Secret Passcode</p>
+
+    <input type="password" id="passcode" placeholder="Passcode">
+    <br>
+    <button onclick="unlock()">Unlock</button>
+
+    <div id="message">
+        <h2>🎉 Happy Birthday, Best Friend! 🎉</h2>
+        <p>
+            You are one of the best parts of my life.
+            May your birthday be filled with happiness,
+            success, and unforgettable memories.
+            Thanks for always being there.
+            ❤️🎂
+        </p>
+    </div>
+</div>
+
+<script>
+function unlock(){
+    const code = "BESTIE2026";
+
+    if(document.getElementById("passcode").value === code){
+        document.getElementById("message").style.display="block";
+    }else{
+        alert("❌ Wrong Passcode! Try Again.");
+    }
+}
+</script>
+
+</body>
+</html>
